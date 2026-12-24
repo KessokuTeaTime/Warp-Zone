@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "band.kessokuteatime.warpzone.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["GameRendererMixin", "GuiMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

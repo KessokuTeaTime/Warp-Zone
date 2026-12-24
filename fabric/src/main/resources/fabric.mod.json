@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "warpzone",
+  "version": "${version}",
+  "name": "${displayName}",
+  "description": "Warp effects in worlds!",
+  "authors": ["Kessoku Tea Time", "KrLite"],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/warp-zone",
+    "sources": "https://github.com/KessokuTeaTime/Warp-Zone",
+    "issues": "https://github.com/KessokuTeaTime/Warp-Zone/issues"
+  },
+  "license": "GPL-3.0-only",
+  "icon": "assets/warpzone/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["band.kessokuteatime.warpzone.fabric.WarpZoneFabric"],
+    "modmenu": ["band.kessokuteatime.warpzone.fabric.WarpZoneModMenu"]
+  },
+  "mixins": ["warpzone.mixins.json"],
+  "depends": {
+    "fabricloader": ">=${fabricLoaderVersion}",
+    "minecraft": "${fabricMinecraftVersionRange}",
+    "java": ">=${javaVersion}",
+    "cloth-config": ">=26.3.0"
+  },
+  "suggests": {"modmenu": "*"}
+}

@@ -2,7 +2,7 @@
 
 # Warp Zone
 
-This mod simply adds a warp effect as you born or close a screen in front of the world. For example, entering a world or closing the options screen.
+This client mod adds a configurable warp effect when opening or closing a screen in front of the world. It supports Fabric and NeoForge; Cloth Config provides the configuration screen.
 
 <br />
 

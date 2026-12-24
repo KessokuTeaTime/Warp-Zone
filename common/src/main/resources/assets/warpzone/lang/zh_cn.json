@@ -1,0 +1,9 @@
+{
+	"modmenu.descriptionTranslation.warpzone": "在你切换界面时显示视场角变换动画。",
+
+	"text.autoconfig.warpzone.title": "Warp Zone",
+	"text.autoconfig.warpzone.category.general": "常规",
+
+	"text.autoconfig.warpzone.option.fovMultiplier": "视场角缩放比例（%）",
+	"text.autoconfig.warpzone.option.excluded"     : "排除的屏幕"
+}
